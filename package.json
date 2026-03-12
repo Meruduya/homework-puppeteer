@@ -1,0 +1,18 @@
+{
+  "name": "homework-puppeteer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "cucumber": "cucumber-js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.2.0",
+    "jest": "^30.3.0",
+    "puppeteer": "^24.39.0"
+  }
+}
